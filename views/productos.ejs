@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo de productos</title>
+</head>
+<body>
+
+    <h1>Catálogo de productos</h1>
+
+    <% productos.forEach(producto => { %>
+        <div>
+            <h3><%= producto.nombre %></h3>
+            <p>Precio: S/. <%= producto.precio %></p>
+        </div>
+    <% }) %>
+
+</body>
+</html>
